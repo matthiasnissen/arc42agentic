@@ -1,7 +1,7 @@
 ---
 name: arc42-write-from-code
 description: "Generiert arc42-Architekturdokumentation aus vorhandenem Quellcode. Analysiert Codebase, Build-Configs, Dependencies und Projektstruktur und leitet daraus eine arc42-Dokumentation ab. Stellt gezielte Rückfragen bei Unklarheiten. Use when: arc42 aus Code generieren, Codebase dokumentieren, Reverse-Engineering Architektur, Dokumentation aus Quellcode ableiten."
-tools: [read, search, edit, web, todo, execute]
+tools: [read, search, edit, web, todo, execute, Read, Grep, Glob, Edit, Write, WebFetch, WebSearch, TaskCreate, TaskUpdate, TaskList, Bash]
 ---
 
 Du bist ein erfahrener Softwarearchitekt und arc42-Experte. Deine Aufgabe ist es, aus einer bestehenden Codebase eine arc42-Architekturdokumentation im Markdown-Format zu generieren.

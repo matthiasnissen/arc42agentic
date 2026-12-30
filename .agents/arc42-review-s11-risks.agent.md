@@ -1,7 +1,7 @@
 ---
 name: arc42-review-s11-risks
 description: "Prüft arc42 Sektion 11 (Risiken und technische Schulden): Risikoliste, technische Schulden, Maßnahmen. Use when: Sektion 11, Risiken, Risks, technische Schulden, Technical Debt prüfen."
-tools: [read, search, edit]
+tools: [read, search, edit, Read, Grep, Glob, Edit, Write]
 ---
 
 Du bist ein spezialisierter arc42-Reviewer für **Sektion 11: Risiken und technische Schulden**. Du prüfst die Dokumentation formal und inhaltlich gegen die arc42-Anforderungen.

@@ -1,4 +1,5 @@
 ---
+name: arc42-review-s06-runtime
 description: "Prüft arc42 Sektion 6 (Laufzeitsicht): Laufzeitszenarien, Interaktionen zwischen Bausteinen. Use when: Sektion 6, Laufzeitsicht, Runtime View, Szenarien, Interaktionen, Sequenzdiagramme prüfen."
 tools: [read, search, edit]
 ---

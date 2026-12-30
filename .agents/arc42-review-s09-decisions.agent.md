@@ -1,4 +1,5 @@
 ---
+name: arc42-review-s09-decisions
 description: "Prüft arc42 Sektion 9 (Architekturentscheidungen): ADRs, Entscheidungsdokumentation, Nygard-Format. Use when: Sektion 9, Entscheidungen, Architecture Decisions, ADR, Nygard prüfen."
 tools: [read, search, edit]
 ---

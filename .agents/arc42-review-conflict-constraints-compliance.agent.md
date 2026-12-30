@@ -1,4 +1,5 @@
 ---
+name: arc42-review-conflict-constraints-compliance
 description: "Konfliktanalyse: Randbedingungen (S2) ↔ Strategie (S4) / Entscheidungen (S9) / Konzepte (S8). Prüft ob Constraints durch nachgelagerte Sektionen verletzt werden. Use when: Constraint-Verletzung, Randbedingungen Compliance, Constraints violated."
 tools: [read, search]
 ---

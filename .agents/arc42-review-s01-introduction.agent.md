@@ -1,4 +1,5 @@
 ---
+name: arc42-review-s01-introduction
 description: "Prüft arc42 Sektion 1 (Einführung und Ziele): Anforderungsüberblick, Qualitätsziele und Stakeholder. Use when: Sektion 1, Einführung, Ziele, Requirements Overview, Quality Goals, Stakeholder prüfen."
 tools: [read, search, edit]
 ---

@@ -1,4 +1,5 @@
 ---
+name: arc42-review-s08-concepts
 description: "Prüft arc42 Sektion 8 (Querschnittliche Konzepte): Übergreifende Lösungsansätze, Muster, Regeln, Domänenmodelle. Use when: Sektion 8, Konzepte, Crosscutting Concepts, Querschnitt, Muster, Domänenmodell prüfen."
 tools: [read, search, edit]
 ---

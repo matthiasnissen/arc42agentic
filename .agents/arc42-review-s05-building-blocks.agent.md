@@ -1,4 +1,5 @@
 ---
+name: arc42-review-s05-building-blocks
 description: "Prüft arc42 Sektion 5 (Bausteinsicht): Statische Zerlegung, Blackbox/Whitebox-Beschreibungen, Hierarchieebenen. Use when: Sektion 5, Bausteinsicht, Building Block View, Blackbox, Whitebox, Komponentenzerlegung prüfen."
 tools: [read, search, edit]
 ---

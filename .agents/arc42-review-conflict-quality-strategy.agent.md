@@ -1,4 +1,5 @@
 ---
+name: arc42-review-conflict-quality-strategy
 description: "Konfliktanalyse: Qualitätsziele (S1) ↔ Lösungsstrategie (S4) ↔ Qualitätsanforderungen (S10). Prüft Konsistenz zwischen Qualitätszielen, strategischen Ansätzen und detaillierten Qualitätsszenarien. Use when: Konflikt Qualität Strategie, Quality Goals vs Strategy, Konsistenz Qualitätsziele."
 tools: [read, search]
 ---

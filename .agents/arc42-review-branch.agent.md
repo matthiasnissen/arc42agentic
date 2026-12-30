@@ -1,4 +1,5 @@
 ---
+name: arc42-review-branch
 description: "Branch-Review: Reviewt nur die geänderten Dateien eines Git-Branches gegen die arc42-Anforderungen. Ermittelt Änderungen per Git-Diff und delegiert an Sektions- und Konflikt-Agenten. Use when: Branch review, Änderungsreview, Delta-Review, PR-Review, geänderte Dateien prüfen."
 tools: [read, search, edit, agent, execute]
 ---

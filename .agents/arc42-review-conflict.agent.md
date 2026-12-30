@@ -1,4 +1,5 @@
 ---
+name: arc42-review-conflict
 description: "Konfliktanalyse-Orchestrator: Führt eine vollständige sektionsübergreifende Konsistenzanalyse der arc42-Dokumentation durch. Prüft alle Konfliktdimensionen zwischen Sektionen. Use when: Konsistenzcheck, Vollständige Konfliktanalyse, Cross-Section Analysis, Widersprüche finden."
 tools: [read, search, edit, agent, execute]
 ---

@@ -1,4 +1,5 @@
 ---
+name: arc42-review
 description: "arc42-Dokumentationsreview: Prüft eine vollständige arc42-Architekturdokumentation formal und inhaltlich gegen die arc42-Anforderungen. Delegiert die Prüfung an spezialisierte Sektion-Agenten und führt sektionsübergreifende Konfliktanalysen durch. Use when: arc42 review, Dokumentation prüfen, Architektur-Review, Qualitätssicherung Dokumentation, Vollständiges Review."
 tools: [read, search, edit, agent, execute]
 ---

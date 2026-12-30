@@ -1,4 +1,5 @@
 ---
+name: arc42-review-s03-context
 description: "Prüft arc42 Sektion 3 (Kontextabgrenzung): Fachlicher Kontext, technischer Kontext, externe Schnittstellen. Use when: Sektion 3, Kontext, Kontextabgrenzung, Scope, Business Context, Technical Context, externe Schnittstellen prüfen."
 tools: [read, search, edit]
 ---

@@ -1,4 +1,5 @@
 ---
+name: arc42-review-s04-solution-strategy
 description: "Prüft arc42 Sektion 4 (Lösungsstrategie): Grundlegende Entscheidungen und Lösungsansätze. Use when: Sektion 4, Lösungsstrategie, Solution Strategy, Technologieentscheidungen, Qualitätsziel-Ansätze prüfen."
 tools: [read, search, edit]
 ---

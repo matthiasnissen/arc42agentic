@@ -1,4 +1,5 @@
 ---
+name: arc42-review-conflict-context-building-blocks
 description: "Konfliktanalyse: Kontextabgrenzung (S3) ↔ Bausteinsicht (S5). Prüft Konsistenz externer Schnittstellen, Kommunikationspartner und Systemgrenzen zwischen Kontext und Bausteinsicht. Use when: Kontext Baustein Konsistenz, Schnittstellen Mismatch, Interface Conflict."
 tools: [read, search]
 ---

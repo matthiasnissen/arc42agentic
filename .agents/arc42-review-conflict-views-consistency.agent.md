@@ -1,4 +1,5 @@
 ---
+name: arc42-review-conflict-views-consistency
 description: "Konfliktanalyse: Bausteinsicht (S5) ↔ Laufzeitsicht (S6) ↔ Verteilungssicht (S7). Prüft Konsistenz von Bausteinen über alle drei Sichten hinweg — statische Zerlegung, dynamisches Verhalten und Deployment. Use when: Sichten Konsistenz, Views Alignment, Baustein Runtime Deployment Mismatch."
 tools: [read, search]
 ---

@@ -1,4 +1,5 @@
 ---
+name: arc42-review-conflict-strategy-decisions
 description: "Konfliktanalyse: Lösungsstrategie (S4) ↔ Architekturentscheidungen (S9). Prüft auf Widersprüche, unbeabsichtigte Redundanz und Alignment zwischen Strategie und Entscheidungen. Use when: Konflikt Strategie Entscheidungen, Strategy vs Decisions, Redundanz ADR Strategie."
 tools: [read, search]
 ---

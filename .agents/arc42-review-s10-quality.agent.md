@@ -1,4 +1,5 @@
 ---
+name: arc42-review-s10-quality
 description: "Prüft arc42 Sektion 10 (Qualitätsanforderungen): Qualitätsübersicht, Qualitätsszenarien, Qualitätsbaum. Use when: Sektion 10, Qualitätsanforderungen, Quality Requirements, Qualitätsbaum, Qualitätsszenarien prüfen."
 tools: [read, search, edit]
 ---

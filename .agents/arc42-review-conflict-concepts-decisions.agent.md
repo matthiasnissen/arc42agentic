@@ -1,4 +1,5 @@
 ---
+name: arc42-review-conflict-concepts-decisions
 description: "Konfliktanalyse: Konzepte (S8) ↔ Entscheidungen (S9). Prüft auf Überschneidungen, Widersprüche und unscharfe Abgrenzung zwischen querschnittlichen Konzepten und Architekturentscheidungen. Use when: Konzepte vs Entscheidungen, Concepts Decisions Overlap, Abgrenzung HOW vs WHAT."
 tools: [read, search]
 ---

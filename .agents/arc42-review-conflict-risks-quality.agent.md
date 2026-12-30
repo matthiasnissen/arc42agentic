@@ -1,4 +1,5 @@
 ---
+name: arc42-review-conflict-risks-quality
 description: "Konfliktanalyse: Risiken (S11) ↔ Qualitätsziele (S1) / Qualitätsanforderungen (S10). Prüft ob Risiken die Qualitätsziele gefährden und ob Gegenmaßnahmen existieren. Use when: Risiken Qualität, Risks vs Quality Goals, unaddressed quality risks."
 tools: [read, search]
 ---

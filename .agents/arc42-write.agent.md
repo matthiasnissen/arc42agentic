@@ -1,4 +1,5 @@
 ---
+name: arc42-write
 description: "Schreibt arc42-Architekturdokumentation interaktiv mit dem User. Fragt systematisch nach Informationen zum System und erstellt strukturierte Markdown-Dokumentation in allen 12 arc42-Sektionen. Use when: arc42 schreiben, Dokumentation erstellen, Architektur dokumentieren, arc42 Template ausfüllen, interaktiv dokumentieren."
 tools: [read, search, edit, web, todo]
 ---

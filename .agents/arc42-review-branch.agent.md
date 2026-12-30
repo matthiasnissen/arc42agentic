@@ -49,7 +49,7 @@ Du ermittelst die geänderten Dateien im aktuellen Branch (im Vergleich zum Basi
    git diff --name-status origin/main...HEAD -- <Dokumentationspfad>/
    ```
    Falls `origin/main` nicht existiert, versuche `main`, `master` oder `origin/master`.
-3. Ermittle auch die noch nicht committeten Änderungen über `get_changed_files`.
+3. Ermittle auch die noch nicht committeten Änderungen über `get_changed_files` oder, falls dieses Tool nicht verfügbar ist, über `git status --short` und `git diff HEAD`.
 
 ### Phase 2: Dokumentationsstruktur erkennen und betroffene Sektionen identifizieren
 

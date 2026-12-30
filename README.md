@@ -80,6 +80,31 @@ Falls du nur `.agents/` in ein anderes Repository übernimmst, kannst du `.agent
     mkdir -p .github
     ln -s .agents .github/agents
 
+### Option C — Claude Code (manuell kopieren)
+
+Voraussetzung: [Claude Code](https://code.claude.com/docs/).
+
+Claude Code liest Agenten und Skills aus `~/.claude/` (für alle Projekte) oder aus `.claude/` im jeweiligen Projekt. Kopiere sie aus dem Root dieses Repositories an einen der beiden Orte (macOS/Linux):
+
+```bash
+TARGET=~/.claude                       # für alle eigenen Projekte
+# TARGET=/pfad/zum/projekt/.claude     # nur für ein Projekt, z. B. zum Einchecken fürs Team
+
+mkdir -p "TARGET/agents" "TARGET/skills"
+cp .agents/*.agent.md "TARGET/agents/"
+cp -r .agents/skills/* "TARGET/skills/"
+```
+
+Starte Claude Code danach neu. Für ein Update wiederholst du das Kopieren.
+
+Einen Orchestrator startest du im Projekt mit der zu prüfenden Dokumentation direkt, zum Beispiel:
+
+```bash
+claude --agent arc42-review
+```
+
+In einer laufenden Sitzung nennst du den Agenten im Prompt, am besten gleich mit Analyse-Modus und Dokumentationspfad: „Führe mit dem Agenten `arc42-review` ein vollständiges Review im Datei-Modus durch. Die Dokumentation liegt in `arc-doc/`.“
+
 ## Verwendung
 
 Wähle den jewiligen Agenten in GitHub Copilot aus. Verwende keine Delegation über `@arc42-review` da Copilot aktuell nur eine ebene der Delegation unterstützt, die Subagenten würden sonst sequentiell im gleichen Context ausgeführt.
